@@ -519,8 +519,18 @@ img {
   color: var(--gold);
 }
 
+.province-entries-section {
+  padding: 3rem 0 1rem;
+  position: relative;
+  background: var(--white);
+  border-left: 3px solid var(--gold);
+  border-right: 3px solid var(--gold);
+}
+
 .province-entry {
-  margin-bottom: 3.5rem;
+  max-width: 860px;
+  margin: 0 auto 3.5rem;
+  padding: 0 2rem;
   scroll-margin-top: 85px;
 }
 
